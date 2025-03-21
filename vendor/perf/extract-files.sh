@@ -19,3 +19,4 @@ export VENDOR=qcom/common/vendor
 export VENDOR_COMMON=${VENDOR}
 
 "../extract-files.sh" "$@"
+"../qspm-6.1/extract-files.sh" "$@"
