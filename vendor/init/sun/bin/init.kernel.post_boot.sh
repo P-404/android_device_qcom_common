@@ -35,8 +35,9 @@ if [ -f /sys/devices/soc0/soc_id ]; then
 fi
 
 case "$platformid" in
-	"618")
-		/vendor/bin/sh /vendor/bin/init.kernel.post_boot-sun.sh
+	"618"|"639")
+		#Pass as an argument the max number of clusters supported on the SOC
+		/vendor/bin/sh /vendor/bin/init.kernel.post_boot-sun.sh 2
 		;;
 	*)
 		echo "***WARNING***: Invalid SoC ID\n\t No postboot settings applied!!\n"
