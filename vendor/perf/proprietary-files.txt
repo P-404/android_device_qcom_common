@@ -1,17 +1,7 @@
-# IRQBalance from LA.VENDOR.13.2.6.r1-02200-KAILUA.0
-vendor/bin/msm_irqbalance|e9bb0e6659ae494e03627bb9c11301e483dedeac
+# IRQBalance from fuxi OS3.0.308.0.WMCCNXM
+vendor/bin/msm_irqbalance|2c29bed4bc587ae7715674855c71b9540e5edd9e
 
-# Dropped by sun, still used by older platforms - from aurora OS2.0.207.0.VNAMIXM
-vendor/bin/hw/vendor.qti.hardware.iop@2.0-service|6a9ecc12c78701c3bced39b0b8baa8a24bc6b831
-vendor/etc/init/vendor.qti.hardware.iop@2.0-service.rc|76fcc3cac6e5afc9d6f6bdf47493cf2eee9dbb4e
-vendor/lib64/libadaptlaunch.so|ab5fd1ae769d7c67d4b327f7f945429aa50feaa3
-vendor/lib64/libperfgluelayer.so|cca05761f7fe61065379a86f051671cc9fc34465
-vendor/lib64/libqti-iopd-client.so|110a6b2bf1d0287e4b5f744ab8bf5bad826f8bfb
-vendor/lib64/libqti-iopd.so|848ad2911f4070d1478a52c695a487069d9601a3
-vendor/lib64/libsplh.so|010dff32788c22d329a16e29b2042a514b03d760
-vendor/lib64/vendor.qti.hardware.perf@2.3.so|f3e074d66d07fe6ff53b9a488cc8e6f79499f5a3
-
-# All unpinned blobs below are extracted from xuanyuan OS3.0.303.0.WOAEUXM
+# All unpinned blobs below are extracted from xuanyuan OS3.0.312.0.WOACNXM
 vendor/bin/hw/vendor.qti.hardware.perf2-hal-service
 vendor/bin/hw/vendor.qti.hardware.servicetrackeraidl-service
 vendor/bin/poweropt-service
