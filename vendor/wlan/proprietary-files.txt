@@ -1,5 +1,6 @@
-# WLAN
+# All unpinned blobs below are extracted from xuanyuan_eea_global OS4.0.8.0.XOAEUXM
 vendor/bin/cnss-daemon
 vendor/bin/wifilearner
-vendor/etc/init/vendor.qti.hardware.wifi.wifilearner@1.0-service.rc
-vendor/lib64/vendor.qti.hardware.wifi.wifilearner@1.0.so
+vendor/etc/init/vendor.qti.hardware.wifi.wifilearner-service.rc
+vendor/etc/vintf/manifest/vendor.qti.hardware.wifi.wifilearner-service.xml
+vendor/lib64/vendor.qti.hardware.wifi.wifilearner-V1-ndk.so
