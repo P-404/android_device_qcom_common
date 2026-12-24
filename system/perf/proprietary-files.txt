@@ -2,7 +2,7 @@
 system/etc/permissions/com.qualcomm.qti.Performance.xml|7976f2fd46b8d07814310cc957a70f829bdd6932
 system/etc/permissions/com.qualcomm.qti.UxPerformance.xml|d92749d80c5d956db8251b08ea6388d3f107a32c
 
-# All unpinned blobs below are extracted from xuanyuan OS3.0.303.0.WOAEUXM
+# All unpinned blobs below are extracted from xuanyuan_eea_global OS4.0.8.0.XOAEUXM
 system/framework/QPerformance.jar
 system/framework/QXPerformance.jar
 system/framework/UxPerformance.jar
@@ -11,21 +11,18 @@ system/lib64/vendor.qti.hardware.perf2-V1-ndk.so
 system_ext/app/PowerSaveMode/PowerSaveMode.apk
 system_ext/app/workloadclassifier/workloadclassifier.apk
 system_ext/bin/perfservice
-system_ext/bin/qspmsvc
 system_ext/etc/init/perfservice.rc
-system_ext/etc/init/qspmsvc.rc
+system_ext/etc/perf/scaler_params.pb
 system_ext/etc/perf/wlc_model.tflite
 system_ext/etc/seccomp_policy/perfservice.policy
 system_ext/lib64/libbeluga.so
 system_ext/lib64/libcomposerextn.qti.so
 system_ext/lib64/libdolphin.so
-system_ext/lib64/libdolphin_ext.so
 system_ext/lib64/libjpegdecoder_ext.so
 system_ext/lib64/libjpegencoder_ext.so
 system_ext/lib64/liblayerext.qti.so
 system_ext/lib64/libpenguin.so
 system_ext/lib64/libpenguin_impl.so
-system_ext/lib64/libqape.qti.so
 system_ext/lib64/libqspm-mem-utils.so
 system_ext/lib64/libqspmsvc.so
 system_ext/lib64/libqti-MemHal-client-system.so
