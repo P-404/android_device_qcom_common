@@ -19,6 +19,7 @@ PRODUCT_BOOT_JARS += \
 
 # Packages
 PRODUCT_PACKAGES += \
+    android.hardware.thermal-V2-ndk \
     android.hardware.thermal@2.0 \
     libavservices_minijail \
     libjsoncpp \
